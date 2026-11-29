@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [The Disclosure Clock Starts Before You Know It's Material.](https://ypro.dev/writing/the-disclosure-clock-starts-before-you-know) · Nov 29, 2026
 - [Route the Writer Cheap. Verify Separately.](https://ypro.dev/ai/route-the-writer-cheap-verify-separately) · Nov 22, 2026
 - [Nvidia's CEO Exit Is a Key-Person Risk in Your AI Stack](https://ypro.dev/writing/nvidia-ceo-exit-key-person-risk-supply-chain) · Nov 22, 2026
 - [The Prospectus Belongs in the Vendor File](https://ypro.dev/ai/the-prospectus-belongs-in-the-vendor-file) · Nov 22, 2026
 - [This Week, the Patch Came After the Break-In](https://ypro.dev/writing/the-patch-came-after-the-break-in) · Nov 22, 2026
-- [Committed-Spend Discounts Are a Loan From Your Future.](https://ypro.dev/writing/committed-spend-discounts-are-a-loan) · Nov 21, 2026
 <!-- LATEST:END -->
 
 ---
