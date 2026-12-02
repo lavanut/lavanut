@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [Enterprise Buyers Want the Executive Trust Call.](https://ypro.dev/writing/enterprise-buyers-want-the-executive-trust-call) · Dec 1, 2026
 - [Your Validation Test Set Is Also a Price Lever](https://ypro.dev/ai/your-test-set-is-also-a-price-lever) · Dec 1, 2026
 - [The Disclosure Clock Starts Before You Know It's Material.](https://ypro.dev/writing/the-disclosure-clock-starts-before-you-know) · Nov 29, 2026
 - [Route the Writer Cheap. Verify Separately.](https://ypro.dev/ai/route-the-writer-cheap-verify-separately) · Nov 22, 2026
 - [Nvidia's CEO Exit Is a Key-Person Risk in Your AI Stack](https://ypro.dev/writing/nvidia-ceo-exit-key-person-risk-supply-chain) · Nov 22, 2026
-- [The Prospectus Belongs in the Vendor File](https://ypro.dev/ai/the-prospectus-belongs-in-the-vendor-file) · Nov 22, 2026
 <!-- LATEST:END -->
 
 ---
