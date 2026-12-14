@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [Stop Training Humans to Compensate for Bad Defaults.](https://ypro.dev/writing/stop-training-humans-to-compensate-for-bad-defaults) · Dec 14, 2026
 - [Your AI Vendor Rents Its GPUs From Someone Else](https://ypro.dev/ai/your-ai-vendor-rents-its-gpus) · Dec 9, 2026
 - [Okta, Entra and Microsoft 365: Who Owns Identity?](https://ypro.dev/writing/okta-entra-microsoft-365-who-owns-identity) · Dec 8, 2026
 - [Your Fraud Rules Decide Who Can Bank With You](https://ypro.dev/ai/fraud-rules-decide-who-can-bank-with-you) · Dec 6, 2026
 - [Enterprise Buyers Want the Executive Trust Call.](https://ypro.dev/writing/enterprise-buyers-want-the-executive-trust-call) · Dec 1, 2026
-- [Your Validation Test Set Is Also a Price Lever](https://ypro.dev/ai/your-test-set-is-also-a-price-lever) · Dec 1, 2026
 <!-- LATEST:END -->
 
 ---
