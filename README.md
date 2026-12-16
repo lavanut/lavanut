@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [Pilot Purgatory: The POCs That Never Die.](https://ypro.dev/writing/pilot-purgatory-pocs-that-never-die) · Dec 16, 2026
 - [Buy the Agent Inventory. Build the Off Switch.](https://ypro.dev/ai/buy-the-agent-inventory-build-the-off-switch) · Dec 15, 2026
 - [Stop Training Humans to Compensate for Bad Defaults.](https://ypro.dev/writing/stop-training-humans-to-compensate-for-bad-defaults) · Dec 14, 2026
 - [Your AI Vendor Rents Its GPUs From Someone Else](https://ypro.dev/ai/your-ai-vendor-rents-its-gpus) · Dec 9, 2026
 - [Okta, Entra and Microsoft 365: Who Owns Identity?](https://ypro.dev/writing/okta-entra-microsoft-365-who-owns-identity) · Dec 8, 2026
-- [Your Fraud Rules Decide Who Can Bank With You](https://ypro.dev/ai/fraud-rules-decide-who-can-bank-with-you) · Dec 6, 2026
 <!-- LATEST:END -->
 
 ---
