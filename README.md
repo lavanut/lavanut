@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [The Cheap Effort Setting Skips the Search](https://ypro.dev/ai/the-cheap-effort-setting-skips-the-search) · Dec 23, 2026
+- [Lean SecOps: Coverage Is Designed, Not Staffed](https://ypro.dev/writing/running-secops-with-a-small-team) · Dec 22, 2026
 - ['We Use Claude' Is Three Different Contracts](https://ypro.dev/ai/we-use-claude-is-three-different-contracts) · Dec 22, 2026
 - [Pilot Purgatory: The POCs That Never Die.](https://ypro.dev/writing/pilot-purgatory-pocs-that-never-die) · Dec 16, 2026
 - [Buy the Agent Inventory. Build the Off Switch.](https://ypro.dev/ai/buy-the-agent-inventory-build-the-off-switch) · Dec 15, 2026
-- [Stop Training Humans to Compensate for Bad Defaults.](https://ypro.dev/writing/stop-training-humans-to-compensate-for-bad-defaults) · Dec 14, 2026
-- [Your AI Vendor Rents Its GPUs From Someone Else](https://ypro.dev/ai/your-ai-vendor-rents-its-gpus) · Dec 9, 2026
 <!-- LATEST:END -->
 
 ---
