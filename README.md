@@ -86,11 +86,11 @@ Start here:
 Latest from ypro.dev:
 
 <!-- LATEST:START -->
+- [Review Is the Control You Forgot to Scale](https://ypro.dev/ai/review-is-the-control-you-forgot-to-scale) · Dec 30, 2026
 - [Data Lineage Is the Evidence Your Examiner Actually Wants.](https://ypro.dev/writing/data-lineage-is-the-evidence-examiners-want) · Dec 29, 2026
 - [The Cheap Effort Setting Skips the Search](https://ypro.dev/ai/the-cheap-effort-setting-skips-the-search) · Dec 23, 2026
 - [Lean SecOps: Coverage Is Designed, Not Staffed](https://ypro.dev/writing/running-secops-with-a-small-team) · Dec 22, 2026
 - ['We Use Claude' Is Three Different Contracts](https://ypro.dev/ai/we-use-claude-is-three-different-contracts) · Dec 22, 2026
-- [Pilot Purgatory: The POCs That Never Die.](https://ypro.dev/writing/pilot-purgatory-pocs-that-never-die) · Dec 16, 2026
 <!-- LATEST:END -->
 
 ---
